@@ -1,0 +1,133 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atendimento | Pedro Matos</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:#f8f9f5;color:#142038;font:16px Arial,sans-serif;--blue:#264ee9}main,header,footer{width:min(1140px,90%);margin:auto}header,nav,footer,.row,.links{display:flex;align-items:center;justify-content:space-between;gap:24px}header{height:84px;border-bottom:1px solid #d8dcd9}a{color:inherit;text-decoration:none}nav,a,button{font-size:14px;font-weight:600}nav{gap:35px}nav a:hover,footer a:hover{color:var(--blue)}.logo{font:bold 26px Arial;letter-spacing:-2px}.logo span,b{color:var(--blue)}.btn,button{border-radius:9px;padding:14px 21px;background:var(--blue);color:white;border:0;cursor:pointer}.dark{background:#142038}.btn:hover,button:hover{background:#1536af}.hero,#about,article{display:grid;grid-template-columns:1.06fr 1fr;align-items:center;gap:5%}.hero{padding:55px 0 60px}.tag,small{font:600 12px monospace;letter-spacing:1.5px;text-transform:uppercase;color:var(--blue)}.tag:before{content:"";display:inline-block;width:8px;height:8px;background:#39b885;border-radius:50%;margin-right:10px}h1,h2,h3{letter-spacing:-.035em;margin:16px 0}h1{font-size:clamp(54px,7.5vw,100px);line-height:1}h2{font-size:clamp(34px,4vw,52px)}h3{font-size:32px}.role{font-size:clamp(18px,2vw,26px);font-weight:600;letter-spacing:-.04em;color:var(--blue)}p{line-height:1.6;color:#49566a;max-width:54ch}.hero p{font-size:18px;margin:22px 0 30px}.links{justify-content:flex-start;flex-wrap:wrap}.art{background:radial-gradient(#cbd2e4 .9px,transparent 1px) center/17px 17px;mask-image:radial-gradient(ellipse,#000 64%,transparent 78%)}svg{width:100%;display:block}section+section,footer{border-top:1px solid #d8dcd9;padding:46px 0}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 22px}.tabs button{background:transparent;border:1px solid #ccd2dc;color:inherit;padding:11px 17px;border-radius:25px}.tabs button[aria-pressed=true],.tabs button:hover{background:#142038;color:white}article{background:white;border:1px solid #dde1e8;padding:4%;border-radius:20px;align-items:start}.chart{background:#eff3ff;border-radius:15px;padding:6%;min-width:0}.chart strong{font-size:40px;letter-spacing:-2px}select{padding:8px;border:1px solid #ccd2dc;border-radius:7px;background:white;color:inherit}summary{cursor:pointer;color:var(--blue);font-weight:bold}details p{font-size:15px}footer{flex-wrap:wrap}#about{align-items:start}#about p{margin-top:0}
+@media(max-width:800px){.hero,#about,article{grid-template-columns:1fr;gap:24px}.art{max-width:420px;margin:auto;width:100%}.hero{padding:42px 0 26px}nav{gap:14px}nav a:last-child{display:none}.row{flex-wrap:wrap;gap:8px}.links{gap:15px}.btn{padding:13px}.tabs button{padding:9px 12px}article{padding:6%}header{height:70px}.chart .row{gap:6px}h3{font-size:27px}}
+#about{gap:36px;align-items:center}
+#about p:last-child,.skills p,.education p{margin-bottom:0}
+#about aside{background:#142038;color:white;padding:clamp(24px,4vw,46px);border-radius:20px}
+#about aside small{color:#68ffd2}
+#about aside p{color:#e2eaff}
+#about aside h3{line-height:1.12;margin:22px 0}
+.skills,.education{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.skills div{background:white;border:1px solid #dde1e8;padding:23px;border-radius:15px}
+.skills h3,.education h3{font-size:19px;letter-spacing:-.03em;margin:0 0 10px;color:#2045ce}
+.skills p,.education p{margin-top:0;font-size:15px}
+.education div{border-left:3px solid #afbefc;padding-left:18px}
+@media(max-width:950px){.skills{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){.skills,.education{grid-template-columns:1fr}#about{gap:22px}.education{gap:24px}}
+
+article{row-gap:26px;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr)}
+#extra{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:18px;min-width:0}
+#extra section{border:1px solid #dde1e8;border-radius:15px;padding:22px;min-width:0}
+#extra h4{font-size:19px;letter-spacing:-.5px;margin:0 0 6px}
+#extra p{font-size:14px;margin:0 0 14px}
+#extra .reading{grid-column:1/-1;background:#eaf8f4;border-left:4px solid #09856d;border-radius:6px;padding:15px 18px;line-height:1.55}
+.breakdown{display:grid;gap:15px}.breakdown div{display:flex;justify-content:space-between;gap:8px;font-size:14px;flex-wrap:wrap}
+.breakdown span{background:#edf1fb;height:9px;width:100%;border-radius:6px;overflow:hidden}
+.breakdown i{display:block;height:100%;background:#3159ec;border-radius:6px}
+.breakdown div:first-child i{background:#07836d}
+@media(max-width:800px){article,#extra{grid-template-columns:minmax(0,1fr)}#extra section{padding:14px}.chart strong{font-size:32px}}
+.badges{grid-column:1/-1;margin:0;text-align:center}
+.badges figcaption{font-weight:700;font-size:clamp(23px,3vw,32px);letter-spacing:-.04em;margin:0 0 20px}
+.badges svg{background:radial-gradient(#cbd6ef 1px,transparent 1px) center/18px 18px,#edf2ff;border-radius:20px;overflow:hidden}
+@media(max-width:600px){.badges svg{border-radius:12px;background-size:12px 12px}}.badges{min-width:0}.badge-scroll{overflow-x:auto;border-radius:16px}.badge-scroll svg{min-width:720px}
+html{scroll-padding-top:88px;background:#080e1c}
+body{background:#080e1c;color:#f6f9ff;--blue:#86b7ff;font-family:"Segoe UI",Arial,sans-serif;overflow-x:clip}
+header{position:fixed;z-index:20;top:0;left:0;width:100%;height:74px;padding:0 max(5%,calc((100% - 1140px)/2));background:#080e1cd9;backdrop-filter:blur(18px);border-color:#ffffff14}
+header:after{content:"";height:2px;width:var(--read,0%);position:absolute;bottom:0;left:0;background:#69f2c5}
+.logo{font-size:30px}.logo span,.tag,small,nav a.active,.links a:hover,footer a:hover{color:#6af0c7}
+.btn,button{transition:transform .22s,background .22s}.btn{border-radius:40px;background:#6af0c7;color:#061824;padding:16px 25px}
+.btn:hover,.links .btn:hover{transform:translateY(-3px);background:#a6ffe7;color:#07121e}
+.dark{background:transparent;color:white;border:1px solid #8dacc3;padding:11px 20px}
+.hero{min-height:max(720px,100svh);padding:110px 0 80px;position:relative;isolation:isolate;grid-template-columns:1fr 1fr;gap:0}
+.hero:before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-2;background:radial-gradient(ellipse at 75% 47%,#213888 0%,#0e1b40 31%,transparent 64%),linear-gradient(125deg,#080e1c,#091126)}
+.hero canvas{position:absolute;inset:0 auto 0 50%;transform:translateX(-50%);width:100vw;height:100%;z-index:-1;pointer-events:none}
+.hero h1{font-size:clamp(86px,9.8vw,150px);line-height:.87;letter-spacing:-.035em;font-weight:850;margin:25px 0}
+.hero h1 span{display:block;color:#89b6ff}.hero h1 b{color:#69f2c5}
+.role{color:white}.hero p{color:#c0cce0;max-width:45ch}.hero .links{gap:28px}
+.art{background:radial-gradient(#b3d4ff44 1px,transparent 1px) center/19px 19px;filter:drop-shadow(0 20px 32px #0c164a);transition:transform .4s ease-out}
+.art svg{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.hero>div:first-child>*{animation:rise .75s both}.hero h1{animation-delay:.08s!important}.hero .role{animation-delay:.16s!important}.hero p{animation-delay:.24s!important}.hero .links{animation-delay:.32s!important}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.numbers{display:flex;justify-content:space-around;text-align:center;padding:36px 0;gap:8px;border-top:1px solid #233352}
+.numbers div{flex:1;color:#bccce3;font-size:15px}.numbers div+div{border-left:1px solid #263451}
+.numbers strong{display:block;font-size:clamp(33px,5vw,64px);color:#80b1ff;letter-spacing:-.06em}
+.ribbon{display:flex;overflow:hidden;background:#70f0c9;color:#071725;margin:0 calc(50% - 50vw);padding:18px 0}
+.ribbon span{white-space:nowrap;flex:none;font-size:20px;letter-spacing:-.03em;font-weight:800;animation:travel 32s linear infinite}
+@keyframes travel{to{transform:translateX(-100%)}}
+main>section:not(.hero),footer{padding:78px 0;border-color:#24324d}
+p{color:#bac8df}h2{font-size:clamp(35px,4.7vw,65px);line-height:1.06}
+.tabs{margin:26px 0}.tabs button{border-color:#394d71}.tabs button[aria-pressed=true],.tabs button:hover{background:#79efce;color:#07172c}
+article{color:#142038;border-radius:26px}article p{color:#49566a}article small,article b,summary{color:#2349c7}
+article>*{animation:rise .46s both}#plot svg rect{transform-box:fill-box;transform-origin:bottom;animation:grow .56s both}
+@keyframes grow{from{transform:scaleY(0)}}.breakdown i{transform-origin:left;animation:extend .6s both}@keyframes extend{from{transform:scaleX(0)}}
+#about aside,.skills div{background:linear-gradient(140deg,#172748,#101a30);border:1px solid #2c4066}
+.skills h3,.education h3{color:#90bbff}.skills div{transition:transform .25s,border-color .25s}.skills div:hover{transform:translateY(-5px);border-color:#65edc4}
+.badges{margin-top:38px}.badges svg{background:radial-gradient(#6084c247 1px,transparent 1px) center/18px 18px,#111f3b}
+.badges g[transform]{transition:translate .32s}.badges g[transform]:hover{translate:0 -9px}
+footer{display:block;text-align:center}footer h3{font-size:clamp(36px,6vw,84px);margin-bottom:36px}footer .links{justify-content:center}
+#menuToggle{display:none}.motion{position:absolute;bottom:20px;right:0;background:#0d1c36;color:#ccdcf6;border:1px solid #405680;border-radius:30px;padding:9px 15px;font-size:12px}
+.paused *{animation:none!important;transition:none!important}.paused{scroll-behavior:auto}
+@media(max-width:800px){
+header{height:64px;gap:14px}.logo{margin-right:auto}#menuToggle{display:block;background:transparent;color:white;padding:8px}
+nav{display:none;position:absolute;top:64px;left:0;width:100%;background:#101c34;padding:24px;align-items:stretch;flex-direction:column}nav.open{display:flex}nav a,nav a:last-child{display:block;padding:9px}
+.hero{grid-template-columns:1fr;gap:4px;padding:106px 0 56px}.hero h1{font-size:clamp(65px,16vw,97px)}.hero p{font-size:16px;margin:16px 0 22px}.hero:before{background:radial-gradient(ellipse at 65% 70%,#1a3378,transparent 60%)}
+.art{width:min(84%,380px)}.numbers div{font-size:12px}.numbers{padding:22px 0}
+main>section:not(.hero),footer{padding:44px 0}.motion{bottom:12px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.motion{display:none}}
+main{padding:40px 0} .tabs{display:none}</style><main><small>Pedro Matos · Dados fictícios</small><h2>Atendimento</h2><div class="tabs"></div><article></article></main><script>
+const cases=[]; cases[1]=["Atendimento","Qual é a demanda de atendimento?","Atendimentos","Os canais de atendimento recebem solicitações com motivos e status diferentes.","A escala da equipe precisa acompanhar os picos de demanda.","Somo as contagens de serviços por mês, mantendo a mesma unidade de atendimento em todo o período.","A série mensal destaca o mês de maior movimento e permite comparar os dois primeiros trimestres.","A liderança pode rever a escala antes de períodos de maior procura.","",[820,1060,940,1320,970,1180]];
+const tabs=document.querySelector('.tabs'),panel=document.querySelector('article')
+function extras(i,a,start,values,fmt,sum){
+const months=['Jan','Fev','Mar','Abr','Mai','Jun'].slice(start,start+a.length)
+const series=a.map((v,j)=>[()=>v[1]-v[0],()=>Math.round(v*[.36,.42,.47,.51,.55,.59][start+j]),()=>v[1],()=>v[1],()=>Math.round(v*[.42,.46,.38,.35,.31,.25][start+j])][i]())
+const total=i===4?a.at(-1):sum(a.map(v=>Array.isArray(v)?v[1]:v))
+const count=i===4?series.at(-1):sum(series)
+const approved=i===2?sum(a.map(v=>v[0])):0
+const phone=i===1?sum(a.map(v=>Math.round(.28*v))):0
+let labels,parts,heading,caption
+switch(i){
+case 0:labels=['No prazo','Em atraso'];parts=[total-count,count];heading='Prazo das ordens';caption='ordens concluídas';break
+case 1:labels=['Digital','Telefone','Presencial'];parts=[count,phone,total-count-phone];heading='Atendimentos por canal';caption='atendimentos';break
+case 2:labels=['Procedentes','Improcedentes'];parts=[approved,total-approved];heading='Resultado da análise';caption='protocolos avaliados';break
+case 3:{
+labels=['Nota 5','Nota 4','Nota 3','Nota 2','Nota 1']
+parts=[0,0,0,0,0]
+for(const [points,n] of a){
+const base=points/n>4.4?n/2:n
+const five=points-4*n+.34*base
+;[five,n-.24*base-five,.16*base,.06*base,.02*base].forEach((v,j)=>parts[j]+=Math.round(v))
+}
+heading='Distribuição das notas';caption='respostas';break}
+case 4:labels=['Até 7 dias','Mais de 7 dias'];parts=[total-count,count];heading='Tempo de atraso';caption='itens vencidos em '+months.at(-1).toLowerCase();break
+}
+const lineTitle=['Ordens concluídas em atraso','Atendimentos digitais','Protocolos avaliados','Respostas à pesquisa','Itens com mais de 7 dias de atraso'][i]
+const peak=Math.max(...series),coords=series.map((v,j)=>[32+j*336/(series.length-1),145-v/peak*111])
+const line=`<svg role="img" aria-label="${series.map((v,j)=>months[j]+' '+v).join(', ')}" viewBox="0 0 400 182">
+<path d="M32 34H368M32 89H368M32 145H368" stroke="#d7def0" stroke-dasharray="4 4"/>
+<polygon points="32,145 ${coords.join(' ')} 368,145" fill="#3159ec" opacity=".09"/>
+<polyline points="${coords.join(' ')}" stroke="#3159ec" fill="none" stroke-width="3" stroke-linejoin="round"/>
+${coords.map(([x,y],j)=>`<g fill="#142038" text-anchor="middle" font-size="16"><circle cx="${x}" cy="${y}" r="5" fill="#3159ec" stroke="white" stroke-width="2"/><text x="${x}" y="${y-12}">${fmt(series[j])}</text><text x="${x}" y="171">${months[j]}</text></g>`).join('')}</svg>`
+const delta=values.at(-1)-values[0]
+const change=delta===0?'não variou':(delta>0?'subiu ':'caiu ')+fmt(Math.abs(delta))+[' pontos percentuais',' atendimentos',' pontos percentuais',' na escala de 1 a 5',' itens'][i]
+const note=[`${count} de ${total} ordens foram concluídas com atraso.`,`O canal digital respondeu por ${fmt(count/total*100)}% dos atendimentos.`,`${approved} de ${total} protocolos foram considerados procedentes.`,`${fmt(100*(parts[0]+parts[1])/total)}% das respostas foram notas 4 ou 5.`,`No último mês, ${count} dos ${total} itens vencidos estavam há mais de uma semana em atraso.`][i]
+panel.querySelector('#extra').innerHTML=`<section><h4>${lineTitle}</h4><p>${i===4?'Posição no fim de cada mês':'Quantidade por mês'} · Dados fictícios</p>${line}</section>
+<section><h4>${heading}</h4><p>${fmt(total)} ${caption} · Dados fictícios</p><div class="breakdown">${parts.map((v,j)=>`<div>${labels[j]}<strong>${fmt(v)} · ${fmt(100*v/total)}%</strong><span><i style="width:${100*v/total}%"></i></span></div>`).join('')}</div></section>
+<div class="reading"><strong>${months[0]} → ${months.at(-1)}</strong> · ${['A taxa de cumprimento de prazo','O volume mensal','A taxa de procedência','A nota média','O estoque de itens vencidos'][i]} ${change}. ${note}</div>`
+}
+function show(i){
+const [name,title,label,context,problem,method,solution,impact,unit,data]=cases[i]
+Array.from(tabs.children).forEach((el,n)=>el.setAttribute('aria-pressed',n===i))
+panel.innerHTML=`<div><small>Projeto 0${i+1} / ${name}</small><h3>${title}</h3><p>${context}</p><p><strong>Problema</strong> · ${problem}</p><details><summary>Ver abordagem, solução e impacto</summary><p><strong>Abordagem</strong> · ${method}</p><p><strong>Solução</strong> · ${solution}</p><p><strong>Impacto esperado</strong> · ${impact}</p></details></div><div class="chart"><div class=row><b>${label}</b><select aria-label="Período"><option>Jan – Jun</option><option>Jan – Mar</option><option>Abr – Jun</option></select></div><div id="plot" aria-live="polite"></div><small>Simulação · Dados fictícios</small></div><div id="extra" aria-live="polite"></div>`
+const filter=panel.querySelector('select')
+function render(){
+const k=filter.selectedIndex,start=k===2?3:0,a=data.slice(start,k===1?3:6),sum=x=>x.reduce((s,v)=>s+v,0)
+const metric=x=>unit?sum(x.map(v=>v[0]))/sum(x.map(v=>v[1]))*(i===3?1:100):i===4?x.at(-1):sum(x)
+const fmt=v=>v.toLocaleString('pt-BR',{maximumFractionDigits:2}),values=a.map(v=>metric([v])),max=i===3?5:unit?100:Math.max(...values)
+panel.querySelector('#plot').innerHTML=`<p><strong>${fmt(metric(a))}${unit}</strong>${i===4?' no fim do período':''}</p><svg viewBox="0 0 420 206">${values.map((v,j)=>{const x=(j+.5)*420/a.length,y=172-138*v/max;return `<g text-anchor="middle" fill="#142038" font-size="15"><rect x="${x-22}" y="${y}" width="44" height="${172-y}" rx="5" fill="${j===values.length-1?'#099c80':'#3159ec'}"/><text x="${x}" y="${y-9}">${fmt(v)}${unit==='%'?'%':''}</text><text x="${x}" y="195">${['Jan','Fev','Mar','Abr','Mai','Jun'][start+j]}</text></g>`}).join('')}</svg>`
+extras(i,a,start,values,fmt,sum)
+}
+filter.onchange=render;render()
+}
+show(1)</script></html>
